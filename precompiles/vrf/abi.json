@@ -1,0 +1,174 @@
+[
+  {
+    "inputs": [],
+    "name": "getBeacon",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "uint64",
+            "name": "drandRound",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bytes",
+            "name": "randomness",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "signature",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "previousSignature",
+            "type": "bytes"
+          }
+        ],
+        "internalType": "struct Beacon",
+        "name": "beacon",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getLatestBeacon",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "uint64",
+            "name": "drandRound",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bytes",
+            "name": "randomness",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "signature",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "previousSignature",
+            "type": "bytes"
+          }
+        ],
+        "internalType": "struct Beacon",
+        "name": "beacon",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getParams",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes",
+            "name": "chainHash",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "publicKey",
+            "type": "bytes"
+          },
+          {
+            "internalType": "uint64",
+            "name": "periodSeconds",
+            "type": "uint64"
+          },
+          {
+            "internalType": "int64",
+            "name": "genesisUnixSec",
+            "type": "int64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "safetyMarginSeconds",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bool",
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "internalType": "uint64",
+            "name": "reshareEpoch",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "slashingGraceBlocks",
+            "type": "uint64"
+          }
+        ],
+        "internalType": "struct VrfParams",
+        "name": "params",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint32",
+        "name": "count",
+        "type": "uint32"
+      },
+      {
+        "internalType": "bytes",
+        "name": "userSeed",
+        "type": "bytes"
+      }
+    ],
+    "name": "getRandomWords",
+    "outputs": [
+      {
+        "internalType": "uint64",
+        "name": "drandRound",
+        "type": "uint64"
+      },
+      {
+        "internalType": "bytes",
+        "name": "seed",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes32[]",
+        "name": "words",
+        "type": "bytes32[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "isEnabled",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "enabled",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]
